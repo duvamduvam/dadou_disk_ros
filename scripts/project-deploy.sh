@@ -3,7 +3,7 @@
 ####################### PROJECT PARAMS #############################
 
 export PROJECT_NAME="hardrive"
-export PROJECT_PATH=~/Nextcloud/Didier/python/dadou_disk/
+export PROJECT_PATH=~/Nextcloud/dev/didier/python/dadou_disk/
 
 export USER_HOST="d"
 export ROOT_HOST="dr"
@@ -27,11 +27,11 @@ export PROJECT_PYTHON_LIB="adafruit_ssd1306"
 export RPI_HOME=/home/didier
 export LOCAL_HOME=~
 
-export UTILS_PROJECT=$LOCAL_HOME/Nextcloud/Didier/python/dadou_utils
+export UTILS_PROJECT=$LOCAL_HOME/Nextcloud/dev/didier/python/dadou_utils
 export UTILS_SCRIPTS=$UTILS_PROJECT/scripts/deploy
 
 declare -A PROJECT_DEPENDENCIES
-PROJECT_DEPENDENCIES[0]=$LOCAL_HOME/Nextcloud/Didier/python/dadou_robot/dadourobot
+PROJECT_DEPENDENCIES[0]=$LOCAL_HOME/Nextcloud/dev/didier/python/dadou_robot/dadourobot
 PROJECT_DEPENDENCIES[1]=$UTILS_PROJECT
 export PROJECT_DEPENDENCIES
 #printf "$PROJECT_DEPENDENCIES[@]"
